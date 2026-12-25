@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hell0%2C+im+Gandhiert+%F0%9F%91%8B;Undergraduate+IT+Student+@+ITS;Backend+%26+System+Design+Enthusiast;Cloud+%26+AI+Engineering+Explorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I%27m+Gandhiert+%F0%9F%91%8B;Undergraduate+IT+Student+@+ITS;Backend+%26+System+Design+Enthusiast;Cloud+%26+AI+Engineering+Explorer" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  Undergraduate Information Technology student at <b>ITS Surabaya</b> currently focused on Software engineering, AI tools usage and System Architecture.
+  Undergraduate Information Technology student at <b>ITS Surabaya</b>, focused on backend engineering, system design, cloud, and applied AI.
 </p>
 
 <p align="center">
@@ -20,13 +20,23 @@
 
 ---
 
-
 ### 👨‍💻 About Me
 
 - 🔭 Currently diving deep into **System Design** & *backend* architecture
 - 🌱 Building projects using **Go (Golang)**, **React**, and **Docker**
 - 🎓 Information Technology student at **Institut Teknologi Sepuluh Nopember (ITS)**
 - ⚡ Interested in *Full-Stack Development*, *Cloud Computing*, and *AI Engineering*
+
+---
+
+### 🚀 Featured Projects
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **VendorAI Recommender** | Full-stack B2B vendor recommender with a React dashboard, FastAPI backend, and ranked vendor explanations for procurement. | [Repo](https://github.com/Gandhiert/VendorAI-Recommender) · [Live app](https://vendor-ai-nu.vercel.app) |
+| **Portfolio** | Personal site for Gandhi Ert Julio: background, experience, and selected work. | [Repo](https://github.com/Gandhiert/portfolio) · [Live](https://gandhiert.app) |
+| **Steam Data Lakehouse / BIGD-FP** | Steam game lakehouse with Kafka streaming, PySpark ETL, MinIO zones, K-Means clustering, and a Streamlit dashboard. | [Repo](https://github.com/Gandhiert/BIGD-FP) |
+| **Emotion Multilabel DistilBERT** | Fine-tuned DistilBERT for 14-label emotion classification, published with evaluation metrics on Hugging Face. | [Repo](https://github.com/Gandhiert/emotion-multilabel-distilbert) · [Hugging Face](https://huggingface.co/Gandhiert/emotion-multilabel-distilbert) |
 
 ---
 
